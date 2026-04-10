@@ -1,0 +1,11 @@
+syntax="proto3";
+
+package patient.events; // All the generated code that we will get based on our proto file are going to a patients.events package and will make it easier for us to manage
+option java_multiple_files = true; // Tells the maven plugin that we want to generate separate files instead of having all the classes generated under a single parent class which can sometimes make it harder to work with
+
+message PatientEvent {
+  string patientId = 1;
+  string name = 2;
+  string email = 3;
+  string event_type = 4;
+}
