@@ -40,7 +40,7 @@ public class GlobalExceptionHandler {
 
 
     @ExceptionHandler(PatientNotFoundException.class)
-    public ResponseEntity<Map<String, String>> handleEmailAlreadyExistsException(
+    public ResponseEntity<Map<String, String>> handlePatientNotFoundException(
             PatientNotFoundException ex
     ) {
         log.warn("Patient not found {}", ex.getMessage());
